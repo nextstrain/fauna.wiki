@@ -16,4 +16,5 @@
 
 * [RethinkDB](https://rethinkdb.com/) --- _NoSQL database_, robust, good api, friendly query language, backup / restore exists, doesn't sync
 * [Horizon](https://github.com/rethinkdb/horizon) --- _JavaScript backend_, access RethinkDB database from the browser, manages sessions, auth, React-friendly
-* [Dat](https://datproject.org/) --- does distributed sync really well, low-level (HTTP rather than HTML)
+* [Dat](https://datproject.org/) --- _distributed datastore_, does distributed sync really well, low-level (HTTP rather than HTML)
+* [noms](https://github.com/attic-labs/noms/) --- _distributed database_, higher level than dat, deals with structured data
