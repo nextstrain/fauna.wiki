@@ -4,6 +4,8 @@
 
 * ability to add new columns at any point (strongly suggests NoSQL)
 * good JSON support
+* authentication
+* permissions
 
 ### Preferred
 
