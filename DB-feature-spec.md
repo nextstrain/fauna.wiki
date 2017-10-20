@@ -4,7 +4,7 @@
 
 * ability to add new columns at any point (strongly suggests NoSQL)
 * good JSON support
-* authentication
+* authentication (Q from james: auth on collections (e.g. the pathogen)? on tables? on rows in tables? on columns & rows in tables?)
 * permissions
 
 ### Preferred
@@ -12,7 +12,7 @@
 * ability to sync local <-> master
 * web interface with CRUD operations
 * git-like history (i.e. easy to roll back or diff commit1...commit2)
-* ability to preview changes before syncing
+* ability to preview changes before syncing (I (james) think this is a must have, or at least to build the tooling to show this before updating the DB)
 
 ### Contenders
 
