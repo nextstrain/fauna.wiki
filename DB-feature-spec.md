@@ -26,8 +26,20 @@
 * [RethinkDB](https://rethinkdb.com/) --- _NoSQL database_, robust, awesome api, friendly query language, backup / restore exists
   * doesn't sync, but [thinker](https://github.com/internalfx/thinker) adds sync functionality to rethink
   * [nice guide to implementing a REST API with Rethink + Express](https://medium.com/@brucelim/creating-a-rest-api-with-rethinkdb-nodejs-express-81ed12f01e59)
-* [CouchDB](http://couchdb.apache.org/) --- _NoSQL database_, main feature is sync, probably the most mature platform with sync, [built-in web interface (fauxton)](http://couchdb.apache.org/fauxton-visual-guide/), SQL-style declarative API
-* [MongoDB](https://docs.mongodb.com/) --- _NoSQL database_, SQL-style declarative API, manual sync or backups through dump and import or copy an entire collection with the [clone command](https://docs.mongodb.com/manual/reference/command/clone/#dbcmd.clone), web interfaces through community projects like [mongo-express](https://github.com/mongo-express/mongo-express), [built-in Python bindings (PyMongo)](http://api.mongodb.com/python/current/tutorial.html)
+* [CouchDB](http://couchdb.apache.org/)
+  * _NoSQL database_
+  * main feature is sync, probably the most mature platform with sync
+  * [built-in web interface (fauxton)](http://couchdb.apache.org/fauxton-visual-guide/)
+  * SQL-style declarative API
+  * No well-maintained Python bindings
+  * [Limited control over permissions](http://docs.couchdb.org/en/2.1.0/intro/security.html#authorization): Supports authorization classes for "members" and "admins" both of which allow read/write on any document in the database
+* [MongoDB](https://docs.mongodb.com/)
+  * _NoSQL database_
+  * SQL-style declarative API
+  * sync by dump/import or by [cloning](https://docs.mongodb.com/manual/reference/command/clone/#dbcmd.clone)
+  * web interfaces through community projects like [mongo-express](https://github.com/mongo-express/mongo-express)
+  * [built-in Python bindings (PyMongo)](http://api.mongodb.com/python/current/tutorial.html)
+  * [Database- and collection-level permissions](https://docs.mongodb.com/manual/core/collection-level-access-control/) implemented through user roles with ability to restrict users to specific set of commands on a specific collection
 * [Horizon](https://github.com/rethinkdb/horizon) --- _JavaScript backend_, access RethinkDB database from the browser, manages sessions, auth, React-friendly
 * [Dat](https://datproject.org/) --- _distributed datastore_, does distributed sync really well, low-level (HTTP rather than HTML)
 * [noms](https://github.com/attic-labs/noms/) --- _distributed database_, higher level than dat, deals with structured data, syncs database base instances, importantly, query system has not yet been built / is experimental
