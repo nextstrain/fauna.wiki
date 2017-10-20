@@ -17,7 +17,9 @@
 
 ### Contenders
 
-* [RethinkDB](https://rethinkdb.com/) --- _NoSQL database_, robust, awesome api, friendly query language, backup / restore exists, doesn't sync, but [thinker](https://github.com/internalfx/thinker) adds sync functionality to rethink
+* [RethinkDB](https://rethinkdb.com/) --- _NoSQL database_, robust, awesome api, friendly query language, backup / restore exists
+  * doesn't sync, but [thinker](https://github.com/internalfx/thinker) adds sync functionality to rethink
+  * [nice guide to implementing a REST API with Rethink + Express](https://medium.com/@brucelim/creating-a-rest-api-with-rethinkdb-nodejs-express-81ed12f01e59)
 * [CouchDB](http://couchdb.apache.org/) --- _NoSQL database_, main feature is sync, probably the most mature platform with sync, [built-in web interface (fauxton)](http://couchdb.apache.org/fauxton-visual-guide/), SQL-style declarative API
 * [MongoDB](https://docs.mongodb.com/) --- _NoSQL database_, SQL-style declarative API, manual sync or backups through dump and import, web interfaces through community projects like [mongo-express](https://github.com/mongo-express/mongo-express), [built-in Python bindings (PyMongo)](http://api.mongodb.com/python/current/tutorial.html)
 * [Horizon](https://github.com/rethinkdb/horizon) --- _JavaScript backend_, access RethinkDB database from the browser, manages sessions, auth, React-friendly
