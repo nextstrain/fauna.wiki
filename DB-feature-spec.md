@@ -16,7 +16,7 @@
 
 ### Contenders
 
-* [RethinkDB](https://rethinkdb.com/) --- _NoSQL database_, robust, good api, friendly query language, backup / restore exists, doesn't sync, but https://github.com/internalfx/thinker adds sync functionality
+* [RethinkDB](https://rethinkdb.com/) --- _NoSQL database_, robust, good api, friendly query language, backup / restore exists, doesn't sync, but [thinker](https://github.com/internalfx/thinker) adds sync functionality to rethink
 * [CouchDB](http://couchdb.apache.org/) --- _NoSQL database_, main feature is sync, probably the most mature platform with sync
 * [Horizon](https://github.com/rethinkdb/horizon) --- _JavaScript backend_, access RethinkDB database from the browser, manages sessions, auth, React-friendly
 * [Dat](https://datproject.org/) --- _distributed datastore_, does distributed sync really well, low-level (HTTP rather than HTML)
