@@ -15,7 +15,9 @@
 * git-like history (i.e. easy to roll back or diff commit1...commit2)
 * ability to preview changes before syncing (I (james) think this is a must have, or at least to build the tooling to show this before updating the DB)
 
-### Contenders
+## Software packages
+
+### DB Contenders
 
 * [RethinkDB](https://rethinkdb.com/) --- _NoSQL database_, robust, awesome api, friendly query language, backup / restore exists
   * doesn't sync, but [thinker](https://github.com/internalfx/thinker) adds sync functionality to rethink
@@ -27,6 +29,6 @@
 * [noms](https://github.com/attic-labs/noms/) --- _distributed database_, higher level than dat, deals with structured data, syncs database base instances, importantly, query system has not yet been built / is experimental
 * [gun](https://github.com/amark/gun) --- _distributed database_, similar in spirit to noms, great looking API
 
-## Other useful pieces
+### Other useful pieces
 
 * [Passport](http://passportjs.org/) --- really nice looking library for managing authentication
