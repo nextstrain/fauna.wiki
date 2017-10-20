@@ -15,6 +15,10 @@
 * git-like history (i.e. easy to roll back or diff commit1...commit2)
 * ability to preview changes before syncing (I (james) think this is a must have, or at least to build the tooling to show this before updating the DB)
 
+### Open questions
+
+* REST API layer for CRUD operations? Or done through direct DB connections (via scripts and web client)?
+
 ## Software packages
 
 ### DB Contenders
