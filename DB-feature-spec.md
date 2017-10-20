@@ -6,6 +6,7 @@
 * good JSON support
 * authentication (Q from james: auth on collections (e.g. the pathogen)? on tables? on rows in tables? on columns & rows in tables?)
 * permissions (i.e., authorization)
+* Python bindings actively under development
 
 ### Preferred
 
@@ -17,8 +18,8 @@
 ### Contenders
 
 * [RethinkDB](https://rethinkdb.com/) --- _NoSQL database_, robust, awesome api, friendly query language, backup / restore exists, doesn't sync, but [thinker](https://github.com/internalfx/thinker) adds sync functionality to rethink
-* [CouchDB](http://couchdb.apache.org/) --- _NoSQL database_, main feature is sync, probably the most mature platform with sync
-* [MongoDB](https://docs.mongodb.com/) --- _NoSQL database_, clean API, manual sync or backups through dump and import, web interfaces through community projects like [mongo-express](https://github.com/mongo-express/mongo-express)
+* [CouchDB](http://couchdb.apache.org/) --- _NoSQL database_, main feature is sync, probably the most mature platform with sync, [built-in web interface (fauxton)](http://couchdb.apache.org/fauxton-visual-guide/), SQL-style declarative API
+* [MongoDB](https://docs.mongodb.com/) --- _NoSQL database_, SQL-style declarative API, manual sync or backups through dump and import, web interfaces through community projects like [mongo-express](https://github.com/mongo-express/mongo-express)
 * [Horizon](https://github.com/rethinkdb/horizon) --- _JavaScript backend_, access RethinkDB database from the browser, manages sessions, auth, React-friendly
 * [Dat](https://datproject.org/) --- _distributed datastore_, does distributed sync really well, low-level (HTTP rather than HTML)
 * [noms](https://github.com/attic-labs/noms/) --- _distributed database_, higher level than dat, deals with structured data, syncs database base instances, importantly, query system has not yet been built / is experimental
