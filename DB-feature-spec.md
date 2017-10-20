@@ -1,0 +1,18 @@
+## Feature requirements for DB platform
+
+### Must haves
+
+* ability to add new columns at any point (strongly suggests NoSQL)
+* good JSON support
+
+### Preferred
+
+* ability to sync local <-> master
+* web interface with CRUD operations
+* git-like history (i.e. easy to roll back or diff commit1...commit2)
+* ability to preview changes before syncing
+
+### Contenders
+
+* [RethinkDB](https://rethinkdb.com/) --- robust, good api, friendly query language, backup / restore exists, doesn't sync
+* [Dat](https://datproject.org/) --- does distributed sync really well, low-level (HTTP rather than HTML)
