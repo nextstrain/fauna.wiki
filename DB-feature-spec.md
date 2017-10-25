@@ -21,7 +21,7 @@
 
 ## Software packages
 
-### DB Contenders
+### Databases
 
 * [RethinkDB](https://rethinkdb.com/) --- 
   * _NoSQL database_
@@ -46,11 +46,15 @@
   * [built-in Python bindings (PyMongo)](http://api.mongodb.com/python/current/tutorial.html)
   * [Database- and collection-level permissions](https://docs.mongodb.com/manual/core/collection-level-access-control/) implemented through user roles with ability to restrict users to specific set of commands on a specific collection
   * [Document validation](https://docs.mongodb.com/manual/core/document-validation/) to enforce a minimal schema
-* [Horizon](https://github.com/rethinkdb/horizon) --- _JavaScript backend_, access RethinkDB database from the browser, manages sessions, auth, React-friendly
 * [Dat](https://datproject.org/) --- _distributed datastore_, does distributed sync really well, low-level (HTTP rather than HTML)
 * [noms](https://github.com/attic-labs/noms/) --- _distributed database_, higher level than dat, deals with structured data, syncs database base instances, importantly, query system has not yet been built / is experimental
 * [gun](https://github.com/amark/gun) --- _distributed database_, similar in spirit to noms, great looking API
 
+### Backend / API
+
+* [Eve](https://github.com/pyeve/eve) --- Python REST API framework
+
 ### Other useful pieces
 
 * [Passport](http://passportjs.org/) --- really nice looking library for managing authentication
+* [Horizon](https://github.com/rethinkdb/horizon) --- _JavaScript backend_, access RethinkDB database from the browser, manages sessions, auth, React-friendly
