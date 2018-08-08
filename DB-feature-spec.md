@@ -50,7 +50,7 @@
 * [noms](https://github.com/attic-labs/noms/) --- _distributed database_, higher level than dat, deals with structured data, syncs database base instances, importantly, query system has not yet been built / is experimental
 * [gun](https://github.com/amark/gun) --- _distributed database_, similar in spirit to noms, great looking API
 * [datomic](http://www.datomic.com/) --- _distributed, transactional, immutable, queryable_, Would run on DynamoDB. Written in Clojure. Datalog query language (may be a steep learning curve). Git like history. Free for open source, else $5000/year. Flexible schema. Probably too advanced for us.
-
+* chado
 
 ### Backend / API
 
